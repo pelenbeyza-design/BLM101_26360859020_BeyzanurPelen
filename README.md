@@ -45,3 +45,4 @@ Bu işlem Ripple-Carry (Elde Aktarmalı) toplama mantığına dayanmaktadır.
 
 Programı çalıştırabilmek için bilgisayarda Python 3 kurulu olmalıdır.
 Proje dosyalarını indirdikten sonra terminal üzerinden Python dosyasının bulunduğu klasöre gidilir.
+python src/python.py
